@@ -49,6 +49,6 @@
         <PackageReference Include="Soenneker.SamGov.HttpClients" Version="11.0.1" Condition="!Exists('../../../soenneker.samgov.httpclients/src/Soenneker.SamGov.HttpClients/Soenneker.SamGov.HttpClients.csproj')" />
         <ProjectReference Include="../../../soenneker.samgov.openapiclient/src/Soenneker.SamGov.OpenApiClient/Soenneker.SamGov.OpenApiClient.csproj" Condition="Exists('../../../soenneker.samgov.openapiclient/src/Soenneker.SamGov.OpenApiClient/Soenneker.SamGov.OpenApiClient.csproj')" />
         <PackageReference Include="Soenneker.SamGov.OpenApiClient" Version="11.0.1" Condition="!Exists('../../../soenneker.samgov.openapiclient/src/Soenneker.SamGov.OpenApiClient/Soenneker.SamGov.OpenApiClient.csproj')" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.934" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.935" />
     </ItemGroup>
 </Project>
